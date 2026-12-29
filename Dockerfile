@@ -21,7 +21,7 @@ FROM base as stage
 RUN CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o /go/bin/giles
 
 
-FROM alpine:3.10 as release
+FROM alpine:3.25 as release
 
 COPY --from=stage /go/bin/giles /usr/bin/giles
 

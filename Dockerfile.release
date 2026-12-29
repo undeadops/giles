@@ -1,4 +1,4 @@
-FROM alpine:3.10 
+FROM alpine:3.25 
 MAINTAINER Mitch Anderson <mitch@undeadops.xyz>
 
 COPY ./giles /usr/bin/giles
